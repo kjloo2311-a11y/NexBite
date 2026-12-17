@@ -6,13 +6,24 @@ A mobile-first railway food discovery app for Malaysia.
 
 ## Download — NexBite V1.0.1
 
-**Browser edition (HTML)** — [Download NexBite V1.0.1.html](https://raw.githubusercontent.com/kjloo2311-a11y/NexBite/main/downloads/NexBite%20V1.0.1.html). If it opens as text, use the browser's Save As option or the GitHub file's Download raw file control. Open the saved HTML in a browser. No installation is required; browser storage support varies. Includes 17 owner-approved listings; distances and hours may change.
+**Production-signed Android edition · 17 approved restaurant listings · Free**
 
-**Android APK — release pending.** V1.0.1 build #3 has passed private build checks and owner mobile acceptance; production signing and public APK upload remain pending.
+| Edition | Download |
+| --- | --- |
+| Android APK | [Download APK](https://github.com/kjloo2311-a11y/NexBite/releases/download/v1.0.1/NexBite-V1.0.1.apk) |
+| Standalone HTML | [Download HTML](https://github.com/kjloo2311-a11y/NexBite/releases/download/v1.0.1/NexBite-V1.0.1.html) |
+| Complete production package | [Download ZIP](https://github.com/kjloo2311-a11y/NexBite/releases/download/v1.0.1/NexBite-V1.0.1-PRODUCTION-SIGNED.zip) |
 
-[View releases](https://github.com/kjloo2311-a11y/NexBite/releases)
+[Release notes and assets](https://github.com/kjloo2311-a11y/NexBite/releases/tag/v1.0.1) · [All releases](https://github.com/kjloo2311-a11y/NexBite/releases)
 
-**iOS:** PWA distribution is planned; a public installation URL is not yet available.
+### Installation
+
+- **Android:** Download the APK from the official release and open it on your Android device. Android 8.0 or later is required. The production package ID is `com.nexbite.app`.
+- **Browser:** Download the HTML and open the saved file in a browser. No installation is required; browser storage support varies. An [HTML file in the repository](https://github.com/kjloo2311-a11y/NexBite/blob/main/downloads/NexBite%20V1.0.1.html) is also available.
+- **ZIP:** Extract the complete production package to access the APK, HTML and checksum manifest. Compare SHA-256 file hashes with the included SHA256SUMS.txt before use.
+- **iOS:** Standalone HTML may be opened in a compatible browser; an installable public PWA is not currently available.
+
+Production build and signing checks passed, including certificate verification and APK/HTML consistency. Release assets were confirmed by the owner-provided GitHub screenshot. Distances and opening hours may change.
 
 ## What's new in V1.0.1
 
