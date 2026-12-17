@@ -1,0 +1,44 @@
+name: Deploy NexBite Web to GitHub Pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['index.html', '.github/workflows/deploy-pages.yml']
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.repository == 'kjloo2311-a11y/NexBite' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage public web edition only
+        run: |
+          python - <<'PY'
+          import pathlib,re,json,shutil
+          p=pathlib.Path('index.html')
+          s=p.read_text()
+          catalog=json.loads(re.search(r'id="catalog">([\s\S]*?)</script>',s)[1])
+          assert len(catalog['listings'])==17
+          assert all(x['Verification']=='owner_approved' and x['Availability']=='available' and not x.get('indoor') for x in catalog['listings'])
+          for marker in ['SAMPLE DATA','PRIVATE OWNER PREVIEW','review-data','Featured Station','Nearby Stations']:
+              assert marker not in s, marker
+          pathlib.Path('_site').mkdir(exist_ok=True)
+          shutil.copyfile(p,'_site/index.html')
+          pathlib.Path('_site/.nojekyll').touch()
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
