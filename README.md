@@ -10,20 +10,21 @@ A mobile-first railway food discovery app for Malaysia.
 
 | Edition | Download |
 | --- | --- |
+| Web edition (iPhone / iPad / desktop) | [Open NexBite Web](https://kjloo2311-a11y.github.io/NexBite/) |
 | Android APK | [Download APK](https://github.com/kjloo2311-a11y/NexBite/releases/download/v1.0.1/NexBite-V1.0.1.apk) |
 | Standalone HTML | [Download HTML](https://github.com/kjloo2311-a11y/NexBite/releases/download/v1.0.1/NexBite-V1.0.1.html) |
 | Complete production package | [Download ZIP](https://github.com/kjloo2311-a11y/NexBite/releases/download/v1.0.1/NexBite-V1.0.1-PRODUCTION-SIGNED.zip) |
 
 [Release notes and assets](https://github.com/kjloo2311-a11y/NexBite/releases/tag/v1.0.1) · [All releases](https://github.com/kjloo2311-a11y/NexBite/releases)
 
-**iPhone / iPad users:** Use the HTML edition. APK files are for Android only and cannot be installed on iOS or iPadOS.
+**iPhone / iPad users:** Open the hosted HTML web edition directly in Safari (recommended), Google Chrome, Microsoft Edge, Firefox or another compatible browser. No file download is required. Do not open the downloaded HTML in the Files app preview (Quick Look), which may prevent catalog loading. APK files are Android only. Safari access has been confirmed by the owner; other iOS browsers have not been individually tested.
 
 ### Installation
 
 - **Android:** Download the APK from the official release and open it on your Android device. Android 8.0 or later is required. The production package ID is `com.nexbite.app`.
-- **Browser:** Download the HTML and open the saved file in a browser. No installation is required; browser storage support varies. An [HTML file in the repository](https://github.com/kjloo2311-a11y/NexBite/blob/main/downloads/NexBite%20V1.0.1.html) is also available.
+- **Windows / macOS:** Open the web edition in Edge, Chrome, Safari, Firefox or another compatible browser, or download the standalone HTML and open the saved file in a desktop browser. No installation is required; browser storage support varies. An [HTML file in the repository](https://github.com/kjloo2311-a11y/NexBite/blob/main/downloads/NexBite%20V1.0.1.html) is also available.
 - **ZIP:** Extract the complete production package to access the APK, HTML and checksum manifest. Compare SHA-256 file hashes with the included SHA256SUMS.txt before use.
-- **iPhone / iPad (iOS / iPadOS):** Download the standalone HTML edition, not the APK. Open the saved HTML using a compatible browser or HTML viewer. Local HTML support may vary; an installable public PWA is not currently available.
+- **iPhone / iPad (iOS / iPadOS):** Open https://kjloo2311-a11y.github.io/NexBite/ in Safari, Chrome, Edge or another compatible browser. Safari is recommended. Internet access is needed to load the hosted page; full offline PWA support is not yet available. In Safari, Share → Add to Home Screen is optional.
 
 Production build and signing checks passed, including certificate verification and APK/HTML consistency. Release assets were confirmed by the owner-provided GitHub screenshot. Distances and opening hours may change.
 
