@@ -4,7 +4,9 @@
 
 A mobile-first railway food discovery app for Malaysia.
 
-## Download
+## Download — NexBite V1.0
+
+**Browser edition (HTML)** — [Download NexBite V1.0.html](https://raw.githubusercontent.com/kjloo2311-a11y/NexBite/main/downloads/NexBite%20V1.0.html). If it opens as text, use the browser's Save As option or the GitHub file's Download raw file control. Open the saved HTML in a browser. No installation is required; browser storage support varies. Includes 17 owner-approved listings; distances and hours may change.
 
 **Android APK — Coming soon.** No verified public APK has been published yet.
 
