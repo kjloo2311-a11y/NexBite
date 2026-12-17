@@ -1,0 +1,64 @@
+name: Web compatibility checks
+on:
+  push:
+    branches: [feature/ios-web-compatibility, main]
+    paths: ['index.html', '.github/workflows/web-compatibility.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify approved catalog and scripts
+        run: |
+          python - <<'PY'
+          import re,json,pathlib,subprocess
+          s=pathlib.Path('index.html').read_text()
+          old=pathlib.Path('downloads/NexBite V1.0.1.html').read_text()
+          pattern=r'id="catalog">([\s\S]*?)</script>'
+          assert re.search(pattern,s)[1]==re.search(pattern,old)[1]
+          assert len(json.loads(re.search(pattern,s)[1])['listings'])==17
+          for marker in ['SAMPLE DATA','PRIVATE OWNER PREVIEW','Featured Station','Nearby Stations','review-data']:
+              assert marker not in s
+          for i,js in enumerate(re.findall(r'<script>([\s\S]*?)</script>',s)):
+              p=pathlib.Path('/tmp')/f'nexbite-web-{i}.js'
+              p.write_text(js)
+              subprocess.run(['node','--check',str(p)],check=True)
+          PY
+      - name: Install browser test tools
+        run: |
+          npm install --no-save --ignore-scripts playwright
+          npx playwright install --with-deps webkit chromium
+      - name: Exercise WebKit and Chromium
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/nexbite-http.log 2>&1 &
+          node --input-type=module <<'JS'
+          import {webkit,chromium,devices} from 'playwright';
+          for(const [name,engine] of [['WebKit',webkit],['Chromium',chromium]]){
+            const browser=await engine.launch();
+            try{
+              const context=await browser.newContext(name==='WebKit'?{...devices['iPhone 13'],reducedMotion:'reduce'}:{viewport:{width:1280,height:800},reducedMotion:'reduce'});
+              const page=await context.newPage();
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/index.html');
+              await page.locator('nav[aria-label="Main navigation"]:not([hidden])').waitFor();
+              await page.getByText('Discover stations',{exact:true}).waitFor();
+              await page.locator('.sd-card:not([disabled])').first().click();
+              await page.locator('#station-portal[open] .fd-row').first().waitFor();
+              await page.locator('#station-portal .fp-close').click();
+              for(const view of ['map','stations','saved','me','explore']){
+                await page.locator('nav [data-view="'+view+'"]').click();
+                await page.locator('nav [data-view="'+view+'"][aria-current="page"]').waitFor();
+              }
+              if(errors.length)throw new Error(errors.join('\n'));
+              console.log(name+' startup, station portal and navigation passed');
+            }finally{await browser.close()}
+          }
+          JS
