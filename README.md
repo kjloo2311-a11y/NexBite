@@ -16,12 +16,14 @@ A mobile-first railway food discovery app for Malaysia.
 
 [Release notes and assets](https://github.com/kjloo2311-a11y/NexBite/releases/tag/v1.0.1) · [All releases](https://github.com/kjloo2311-a11y/NexBite/releases)
 
+**iPhone / iPad users:** Use the HTML edition. APK files are for Android only and cannot be installed on iOS or iPadOS.
+
 ### Installation
 
 - **Android:** Download the APK from the official release and open it on your Android device. Android 8.0 or later is required. The production package ID is `com.nexbite.app`.
 - **Browser:** Download the HTML and open the saved file in a browser. No installation is required; browser storage support varies. An [HTML file in the repository](https://github.com/kjloo2311-a11y/NexBite/blob/main/downloads/NexBite%20V1.0.1.html) is also available.
 - **ZIP:** Extract the complete production package to access the APK, HTML and checksum manifest. Compare SHA-256 file hashes with the included SHA256SUMS.txt before use.
-- **iOS:** Standalone HTML may be opened in a compatible browser; an installable public PWA is not currently available.
+- **iPhone / iPad (iOS / iPadOS):** Download the standalone HTML edition, not the APK. Open the saved HTML using a compatible browser or HTML viewer. Local HTML support may vary; an installable public PWA is not currently available.
 
 Production build and signing checks passed, including certificate verification and APK/HTML consistency. Release assets were confirmed by the owner-provided GitHub screenshot. Distances and opening hours may change.
 
