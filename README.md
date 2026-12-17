@@ -45,8 +45,12 @@ Explore food near railway stations, browse rail lines and save discoveries. Init
 
 Only approved restaurant information and tested, signed release builds will be published. This repository is a public distribution showcase, not the internal development repository.
 
-## Feedback
+## Feedback & Support
 
-[Report an issue](https://github.com/kjloo2311-a11y/NexBite/issues)
+**Contact:** [nexbite.my@gmail.com](mailto:nexbite.my@gmail.com)
+
+Email us for restaurant suggestions, incorrect opening hours or addresses, general feedback and enquiries. For technical bugs and feature requests, you can also [open a GitHub issue](https://github.com/kjloo2311-a11y/NexBite/issues).
+
+Please do not include passwords, payment details or other sensitive personal information in feedback.
 
 NexBite is an independent project and is not affiliated with railway operators.
