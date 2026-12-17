@@ -49,7 +49,7 @@ jobs:
               page.on('pageerror',e=>errors.push(e.message));
               await page.goto('http://127.0.0.1:8765/index.html');
               await page.locator('nav[aria-label="Main navigation"]:not([hidden])').waitFor();
-              await page.getByText('Discover stations',{exact:true}).waitFor();
+              await page.locator('.research-panel h2').filter({hasText:'Discover stations'}).waitFor();
               await page.locator('.sd-card:not([disabled])').first().click();
               await page.locator('#station-portal[open] .fd-row').first().waitFor();
               await page.locator('#station-portal .fp-close').click();
