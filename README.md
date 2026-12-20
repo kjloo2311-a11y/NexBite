@@ -4,6 +4,10 @@
 
 A mobile-first railway food discovery app for Malaysia.
 
+## Release status
+
+V1.0.1 remains the latest published edition. V1.1.0 is under development and is not available for public download. Use the [official release](https://github.com/kjloo2311-a11y/NexBite/releases/tag/v1.0.1) as the distribution baseline. See the [download directory guide](downloads/README.md) for current and archived files.
+
 ## Download — NexBite V1.0.1
 
 **Production-signed Android edition · 17 approved restaurant listings · Free**
