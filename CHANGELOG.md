@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — V1.1.0
+
+- Development and acceptance in progress; no new public application build or release.
+- Documentation clarifies the official V1.0.1 download baseline and archived HTML editions.
+
 ## V1.0.1 — 2026-12-17
 
 - Final build #3: removed Featured Station cards; retained Discover stations and unified station portal. Owner mobile acceptance confirmed.
