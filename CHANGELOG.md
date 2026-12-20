@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased — V1.1.0
+## V1.1.0 — HTML-only release candidate — 2026-12-20
 
-- Development and acceptance in progress; no new public application build or release.
-- Documentation clarifies the official V1.0.1 download baseline and archived HTML editions.
+- Independently published a tested, self-contained HTML edition with three approved SP13 listings.
+- Kept the production V1.0.1 website, its 17 approved restaurant listings, signed Android APK, HTML and ZIP downloads unchanged.
+- No new Android APK and no unpublished restaurant data distributed.
+- [Download standalone HTML](https://github.com/kjloo2311-a11y/NexBite/raw/main/downloads/NexBite-V1.1.0.html).
 
 ## V1.0.1 — 2026-12-17
 

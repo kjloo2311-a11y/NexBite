@@ -6,7 +6,13 @@ A mobile-first railway food discovery app for Malaysia.
 
 ## Release status
 
-V1.0.1 remains the latest published edition. V1.1.0 is under development and is not available for public download. Use the [official release](https://github.com/kjloo2311-a11y/NexBite/releases/tag/v1.0.1) as the distribution baseline. See the [download directory guide](downloads/README.md) for current and archived files.
+V1.0.1 remains the production website and Android edition, with its original 17 approved restaurant listings. V1.1.0 is available separately as an HTML-only release candidate with three approved SP13 (Salak Selatan) listings. The production website, signed APK and V1.0.1 downloads are unchanged. See the [download directory guide](downloads/README.md) for current and archived files.
+
+## Download — NexBite V1.1.0 (HTML-only)
+
+[Download standalone HTML](https://github.com/kjloo2311-a11y/NexBite/raw/main/downloads/NexBite-V1.1.0.html) · [View file](downloads/NexBite-V1.1.0.html)
+
+This separately distributed, tested HTML candidate is scoped to three owner-approved SP13 listings. It is not a replacement for the seventeen-listing production catalog. Open it in a compatible browser after downloading; the file is self-contained. No V1.1.0 APK is being released.
 
 ## Download — NexBite V1.0.1
 
@@ -48,7 +54,7 @@ Explore food near railway stations, browse rail lines and save discoveries. Init
 
 ## Release policy
 
-Only approved restaurant information and tested, signed release builds will be published. This repository is a public distribution showcase, not the internal development repository.
+Only approved restaurant information and tested builds will be published. Android production releases require signing; the standalone HTML edition is distributed separately. This repository is a public distribution showcase, not the internal development repository.
 
 ## Feedback & Support
 
